@@ -1,20 +1,19 @@
-PSYCHO CHAT WEBSITE
+PYSCHOMATE WEBSITE
 
 Contents
-- index.html: new Psycho Chat homepage
+- index.html: PyschoMate homepage
 - browser_static.html: static character-file showcase
 - css/psycho.css and js/psycho.js: homepage styles and interactions
 - css/browser.css and js/browser.js: character showcase styles and interactions
+- todo.html: Windows and Linux source installation guide
 
 Preview
-Open index.html in a browser. The homepage links to browser_static.html.
+Open index.html in a browser. The “Meet the characters” link opens https://gochatapp.github.io/.
 
 Deploy
-Copy the contents of this folder into your website repository root. Keep the css/ and js/ folders alongside both HTML files. No build step is required.
+Copy the contents of this folder into your website repository root. Keep the css/ and js/ folders alongside the HTML files. No build step is required.
 
 Notes
-- The release download link is carried over from the supplied Character XI homepage.
-- The local chat address and setup requirements are based on the supplied homepage.
-- Telegram is described as optional for browser-only use; phone access is via Telegram integration.
+- Install Python before following the setup steps in todo.html.
+- The installation guide documents cloning psychomate/psychomate and running zerver.bat on Windows or zerver.sh on Linux.
 - Hosted model/API usage may incur provider charges. The app itself is described as having no subscription.
-- No why.html page is included, as requested.

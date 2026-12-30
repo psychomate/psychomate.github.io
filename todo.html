@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101113">
+  <meta name="description" content="Install PyschoMate from source on Windows or Linux.">
+  <title>PyschoMate installation guide</title>
+  <link rel="stylesheet" href="css/psycho.css">
+  <script defer src="js/psycho.js"></script>
+</head>
+<body id="top">
+  <header class="header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="PyschoMate home"><span class="brand-mark">P</span><span>PYSCHO<span class="red">MATE</span></span></a>
+      <nav><a href="index.html">Home</a><a href="https://gochatapp.github.io/">Meet the characters</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">INSTALLATION GUIDE</span>
+          <h1>Install PyschoMate on <span class="red">your computer.</span></h1>
+          <p>Install Python first. Then clone the project and run its setup script for your operating system.</p>
+        </div>
+        <div class="install-options">
+          <section class="install-option" aria-labelledby="windows-install">
+            <div class="install-option__header">
+              <h2 id="windows-install">Windows</h2>
+              <div class="install-actions">
+                <span class="copy-status" aria-live="polite"></span>
+                <button class="copy-button" type="button" data-copy aria-label="Copy Windows install commands" title="Copy commands">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"></rect><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"></path></svg>
+                  Copy
+                </button>
+              </div>
+            </div>
+            <pre class="install-command"><code>git clone https://github.com/psychomate/psychomate.git
+cd psychomate
+zerver.bat</code></pre>
+          </section>
+          <section class="install-option" aria-labelledby="linux-install">
+            <div class="install-option__header">
+              <h2 id="linux-install">Linux</h2>
+              <div class="install-actions">
+                <span class="copy-status" aria-live="polite"></span>
+                <button class="copy-button" type="button" data-copy aria-label="Copy Linux install commands" title="Copy commands">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"></rect><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"></path></svg>
+                  Copy
+                </button>
+              </div>
+            </div>
+            <pre class="install-command"><code>git clone https://github.com/psychomate/psychomate.git
+cd psychomate
+chmod +x zerver.sh
+./zerver.sh</code></pre>
+          </section>
+        </div>
+        <div class="setup-callout">
+          <b>Run the commands from a terminal</b>
+          <span>On Windows, use Command Prompt or PowerShell. On Linux, use your shell.</span>
+          <a href="index.html#setup">Back to PyschoMate ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><small>PyschoMate · Windows and Linux source installation.</small></div></footer>
+</body>
+</html>
