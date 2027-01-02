@@ -8,7 +8,7 @@ Contents
 - install.html: Windows and Linux source installation guide
 
 Preview
-Open index.html in a browser. The “Meet the characters” link opens https://gochatapp.github.io/.
+Open index.html in a browser. The “Meet the characters” link opens browser_static.html.
 
 Deploy
 Copy the contents of this folder into your website repository root. Keep the css/ and js/ folders alongside the HTML files. No build step is required.
